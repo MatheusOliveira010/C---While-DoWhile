@@ -1,4 +1,4 @@
-﻿/* Console.WriteLine("5");
+﻿Console.WriteLine("5");
 Console.WriteLine("4");
 Console.WriteLine("3");
 Console.WriteLine("2");
@@ -19,9 +19,9 @@ do
     Console.WriteLine(contador);
     contador--;
 } while (contador >= 1);
-Console.WriteLine("Contagem chogou ao fim!");*/
+Console.WriteLine("Contagem chogou ao fim!");
 
-/*Console.WriteLine("SOMA DE VENDAS");
+Console.WriteLine("SOMA DE VENDAS");
 int valor, total = 0;
 
 do
@@ -134,7 +134,7 @@ do
             Console.WriteLine("Opção inválida, tente novamente!");
             break;
     }
-} while (opcao != 3); // Repete o sistema até escolher a opção 3 - Sair. */
+} while (opcao != 3); // Repete o sistema até escolher a opção 3 - Sair.
 
 Console.WriteLine("CONVERSOR DE TEMPERATURA");
 
@@ -174,6 +174,7 @@ do
             break;
     }
 } while (opcao != 3);
+
 
 
 
